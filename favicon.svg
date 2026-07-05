@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#15161a"/>
+  <!-- left half: TEAM A colour -->
+  <path d="M32 12 A20 20 0 0 0 32 52 Z" fill="#1c9b4b"/>
+  <!-- right half: TEAM B colour -->
+  <path d="M32 12 A20 20 0 0 1 32 52 Z" fill="#c8102e"/>
+  <!-- center divider matches page bg -->
+  <rect x="30.5" y="12" width="3" height="40" fill="#15161a"/>
+  <!-- ball/spark in middle = accent colour -->
+  <circle cx="32" cy="32" r="7" fill="#ffce00"/>
+  <circle cx="32" cy="32" r="2.6" fill="#15161a"/>
+</svg>
